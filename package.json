@@ -1,0 +1,27 @@
+{
+  "name": "dsh-philosophical-annals-preset",
+  "version": "1.0.0",
+  "description": "Optional 哲学年鉴 agent preset bundle for DeepSeek Harness.",
+  "license": "MIT",
+  "author": "Philosophical Annals contributors",
+  "type": "module",
+  "keywords": ["deepseek", "harness", "dsh", "dsh-plugin", "agent-preset", "philosophy"],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/1360690/dsh-philosophical-annals-preset.git"
+  },
+  "homepage": "https://github.com/1360690/dsh-philosophical-annals-preset#readme",
+  "bugs": {
+    "url": "https://github.com/1360690/dsh-philosophical-annals-preset/issues"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "files": [
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ]
+}
